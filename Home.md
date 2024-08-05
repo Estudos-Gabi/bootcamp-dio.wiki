@@ -1,7 +1,5 @@
 ![Banner]( https://github.com/Estudos-Gabi/bootcamp-dio/blob/main/imagens/banners.png)
 
-### Descrição
-
 ## Bootcamp Full Stack com .NET e React
 
 <p> Este Bootcamp visa formar desenvolvedores full stack capazes de criar aplicações webs completas, utilizando .NET para o back-end e React para o front-end.
