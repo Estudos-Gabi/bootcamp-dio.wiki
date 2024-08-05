@@ -1,4 +1,3 @@
-Legenda:
-🟢 Concluded
-🟡 On Going
-🔴 Not Started
+*  🟢 Concluded
+*  🟡 On Going
+*  🔴 Not Started
